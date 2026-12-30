@@ -7,3 +7,4 @@ workspace.code-workspace
 .pio/
 build/
 C:/temp/
+compile_commands.json
